@@ -4836,115 +4836,115 @@ export const blogsData = [
   <p><strong>Q: Is it safe to upload my rent agreement and PAN to an online tool?</strong><br> A: With GoPDFGo, the conversion happens entirely inside your browser. Your documents are processed on your own device and never uploaded to any server, so your PAN number, address and the property owner's details stay private.</p>
   `
   }, 
-  // {
-  //   id: "remove-author-name-from-pdf-before-sending-resume",
-  // title: "Your Resume Says Someone Else Wrote It: Removing the Author Name From a PDF",
-  // seoTitle: "Remove the Author Name From a PDF Resume | GoPDFGo",
-  // keywords: "remove author name from pdf, pdf shows wrong author, change pdf author, resume pdf author name, remove name from pdf properties, edit pdf author online, pdf properties author, fix pdf author before sending",
-  // excerpt: "You used a friend's resume template or a shared office laptop, and now your PDF's properties name someone else. Here is how to see it, fix it, and set a title worth having.",
-  // date: "September 05, 2026",
-  // publishedAt: "2026-09-05",
-  // imageUrl: "/images/blogs/remove-author-name-from-pdf-before-sending-resume.webp",
-  // content: `
-  // <p>Here is a small thing that happens to a lot of people applying for jobs, and almost nobody notices until someone points it out.</p>
+  {
+    id: "remove-author-name-from-pdf-before-sending-resume",
+  title: "Your Resume Says Someone Else Wrote It: Removing the Author Name From a PDF",
+  seoTitle: "Remove the Author Name From a PDF Resume | GoPDFGo",
+  keywords: "remove author name from pdf, pdf shows wrong author, change pdf author, resume pdf author name, remove name from pdf properties, edit pdf author online, pdf properties author, fix pdf author before sending",
+  excerpt: "You used a friend's resume template or a shared office laptop, and now your PDF's properties name someone else. Here is how to see it, fix it, and set a title worth having.",
+  date: "December 02, 2026",
+  publishedAt: "2026-12-02",
+  imageUrl: "/images/blogs/remove-author-name-from-pdf-before-sending-resume.webp",
+  content: `
+  <p>Here is a small thing that happens to a lot of people applying for jobs, and almost nobody notices until someone points it out.</p>
 
-  // <p>You needed a resume. A friend sent you their format, or you downloaded a template, or you built it on a college lab computer. You replaced every word with your own details, exported a PDF, and sent it off. The page is entirely yours.</p>
+  <p>You needed a resume. A friend sent you their format, or you downloaded a template, or you built it on a college lab computer. You replaced every word with your own details, exported a PDF, and sent it off. The page is entirely yours.</p>
 
-  // <p>The document's properties are not. Open that PDF, press Ctrl+D, and the <strong>Author</strong> line may well still say <em>Priya Menon</em>, or <em>lab-pc-04</em>, or the name of whoever set up the template two years ago.</p>
+  <p>The document's properties are not. Open that PDF, press Ctrl+D, and the <strong>Author</strong> line may well still say <em>Priya Menon</em>, or <em>lab-pc-04</em>, or the name of whoever set up the template two years ago.</p>
 
-  // <p>Recruiters do open that panel. Some applicant tracking systems read it automatically. It is a strange thing for a hiring manager to see a candidate's file attributed to someone else, and it costs nothing to fix.</p>
+  <p>Recruiters do open that panel. Some applicant tracking systems read it automatically. It is a strange thing for a hiring manager to see a candidate's file attributed to someone else, and it costs nothing to fix.</p>
 
-  // <h2>Why Your Name Is Not the One In There</h2>
+  <h2>Why Your Name Is Not the One In There</h2>
 
-  // <p>The Author field is not typed in by anyone. It is filled automatically from the account name on the machine where the document was first created, and then it stays put through every later edit and export.</p>
+  <p>The Author field is not typed in by anyone. It is filled automatically from the account name on the machine where the document was first created, and then it stays put through every later edit and export.</p>
 
-  // <p>So it survives the things you would expect to reset it:</p>
+  <p>So it survives the things you would expect to reset it:</p>
 
-  // <ul>
-  //   <li><strong>A shared template.</strong> You edited someone else's file. Their name came with it.</li>
-  //   <li><strong>A borrowed or office laptop.</strong> The account name belongs to the machine, not to you.</li>
-  //   <li><strong>A cyber cafe or college lab.</strong> Often a generic machine name, which looks careless rather than wrong.</li>
-  //   <li><strong>A previous employer's computer.</strong> The most awkward version: a resume for a new job, attributed to an account at the old one.</li>
-  // </ul>
+  <ul>
+    <li><strong>A shared template.</strong> You edited someone else's file. Their name came with it.</li>
+    <li><strong>A borrowed or office laptop.</strong> The account name belongs to the machine, not to you.</li>
+    <li><strong>A cyber cafe or college lab.</strong> Often a generic machine name, which looks careless rather than wrong.</li>
+    <li><strong>A previous employer's computer.</strong> The most awkward version: a resume for a new job, attributed to an account at the old one.</li>
+  </ul>
 
-  // <p>The same applies to the <strong>Creator</strong> and <strong>Producer</strong> lines, which name the software - sometimes a licensed copy registered to a company you no longer work for.</p>
+  <p>The same applies to the <strong>Creator</strong> and <strong>Producer</strong> lines, which name the software - sometimes a licensed copy registered to a company you no longer work for.</p>
 
-  // <h2>Fixing It Without Rebuilding the Resume</h2>
+  <h2>Fixing It Without Rebuilding the Resume</h2>
 
-  // <p>You do not need to redo the document. The information block sits alongside the pages, separate from them, and can be rewritten on its own. Your layout, fonts, spacing and content are untouched.</p>
+  <p>You do not need to redo the document. The information block sits alongside the pages, separate from them, and can be rewritten on its own. Your layout, fonts, spacing and content are untouched.</p>
 
-  // <div class="tool-box">
-  //   <h3>How to Fix the Author Name on Your Resume PDF</h3>
-  //   <ul>
-  //     <li><strong>Step 1:</strong> Open <a href="/remove-pdf-metadata">Remove PDF Metadata</a> and drop your resume in. It is read on your own device, which is worth knowing for a file that carries your address and phone number.</li>
-  //     <li><strong>Step 2:</strong> Look at the <strong>Author</strong> field. If it holds a name that is not yours, that is what recruiters can see.</li>
-  //     <li><strong>Step 3:</strong> Replace it with your own name, or clear it entirely - both are fine, and an empty field is better than a wrong one.</li>
-  //     <li><strong>Step 4:</strong> Set the <strong>Title</strong> to something deliberate, like "Anjali Nair - Marketing Executive - Resume". This is what shows in the browser tab when your PDF is opened.</li>
-  //     <li><strong>Step 5:</strong> Clear <strong>Creator</strong> and <strong>Producer</strong>, which only name software, and leave the date checkbox ticked if you would rather not advertise when the file was made.</li>
-  //     <li><strong>Step 6:</strong> Apply, download, then open the new file's properties once to confirm it reads the way you want.</li>
-  //   </ul>
-  // </div>
+  <div class="tool-box">
+    <h3>How to Fix the Author Name on Your Resume PDF</h3>
+    <ul>
+      <li><strong>Step 1:</strong> Open <a href="/remove-pdf-metadata">Remove PDF Metadata</a> and drop your resume in. It is read on your own device, which is worth knowing for a file that carries your address and phone number.</li>
+      <li><strong>Step 2:</strong> Look at the <strong>Author</strong> field. If it holds a name that is not yours, that is what recruiters can see.</li>
+      <li><strong>Step 3:</strong> Replace it with your own name, or clear it entirely - both are fine, and an empty field is better than a wrong one.</li>
+      <li><strong>Step 4:</strong> Set the <strong>Title</strong> to something deliberate, like "Anjali Nair - Marketing Executive - Resume". This is what shows in the browser tab when your PDF is opened.</li>
+      <li><strong>Step 5:</strong> Clear <strong>Creator</strong> and <strong>Producer</strong>, which only name software, and leave the date checkbox ticked if you would rather not advertise when the file was made.</li>
+      <li><strong>Step 6:</strong> Apply, download, then open the new file's properties once to confirm it reads the way you want.</li>
+    </ul>
+  </div>
 
-  // <h2>Set the Title, Do Not Just Blank Everything</h2>
+  <h2>Set the Title, Do Not Just Blank Everything</h2>
 
-  // <p>It is tempting to clear all six fields and move on. For most documents that is right, but a resume is the one case where filling a field in beats emptying it.</p>
+  <p>It is tempting to clear all six fields and move on. For most documents that is right, but a resume is the one case where filling a field in beats emptying it.</p>
 
-  // <p>The Title is what appears in the tab when a recruiter opens your PDF in a browser, which is how most of them will read it. A tab reading "Anjali Nair - Marketing Executive - Resume" is a small, free signal of care. A tab reading "Untitled document (3)" is a small signal of the opposite.</p>
+  <p>The Title is what appears in the tab when a recruiter opens your PDF in a browser, which is how most of them will read it. A tab reading "Anjali Nair - Marketing Executive - Resume" is a small, free signal of care. A tab reading "Untitled document (3)" is a small signal of the opposite.</p>
 
-  // <p>So: real Title, your name in Author, and clear the rest.</p>
+  <p>So: real Title, your name in Author, and clear the rest.</p>
 
-  // <h2>It Is Not Only Resumes</h2>
+  <h2>It Is Not Only Resumes</h2>
 
-  // <p>The same thing happens anywhere templates get passed around, which in practice covers most of student and small-business life.</p>
+  <p>The same thing happens anywhere templates get passed around, which in practice covers most of student and small-business life.</p>
 
-  // <p><strong>College project reports.</strong> One senior's format circulates through an entire batch, edited by thirty juniors. Every submitted PDF then carries that senior's name in the Author field - an odd thing for an evaluator to find on work you are being graded for individually.</p>
+  <p><strong>College project reports.</strong> One senior's format circulates through an entire batch, edited by thirty juniors. Every submitted PDF then carries that senior's name in the Author field - an odd thing for an evaluator to find on work you are being graded for individually.</p>
 
-  // <p><strong>Quotations and invoices.</strong> A freelancer who started from a template found online is sending clients a document attributed to a stranger. And a firm whose PDF exporter writes its licence holder into the Producer line is quietly telling every recipient which software it pays for.</p>
+  <p><strong>Quotations and invoices.</strong> A freelancer who started from a template found online is sending clients a document attributed to a stranger. And a firm whose PDF exporter writes its licence holder into the Producer line is quietly telling every recipient which software it pays for.</p>
 
-  // <p><strong>Files forwarded to you.</strong> This one is worth making a habit. A document that has passed through three organisations can still name someone at the first, and forwarding it on makes you the person who shared it. A quick look before you pass anything along costs nothing.</p>
+  <p><strong>Files forwarded to you.</strong> This one is worth making a habit. A document that has passed through three organisations can still name someone at the first, and forwarding it on makes you the person who shared it. A quick look before you pass anything along costs nothing.</p>
 
-  // <p>The fix is the same in every case, and it takes the same half a minute.</p>
+  <p>The fix is the same in every case, and it takes the same half a minute.</p>
 
-  // <h2>While You Are Cleaning It Up</h2>
+  <h2>While You Are Cleaning It Up</h2>
 
-  // <p>A few other things worth checking on the same file, since you have it open anyway.</p>
+  <p>A few other things worth checking on the same file, since you have it open anyway.</p>
 
-  // <p><strong>The filename.</strong> Metadata is invisible; the filename is not. "resume final final v3.pdf" arrives in an inbox looking exactly as considered as it sounds. Rename it to your name and the role.</p>
+  <p><strong>The filename.</strong> Metadata is invisible; the filename is not. "resume final final v3.pdf" arrives in an inbox looking exactly as considered as it sounds. Rename it to your name and the role.</p>
 
-  // <p><strong>The size.</strong> Some portals cap resume uploads at 1 MB or 2 MB, and a resume with a photo can cross that. <a href="/compress-pdf">Compress PDF</a> handles it; for the hard exact-KB caps on government portals, <a href="/blog/optimize-pdf-under-50kb-government-recruitment-forms">the 50 KB guide</a> covers the tighter cases.</p>
+  <p><strong>The size.</strong> Some portals cap resume uploads at 1 MB or 2 MB, and a resume with a photo can cross that. <a href="/compress-pdf">Compress PDF</a> handles it; for the hard exact-KB caps on government portals, <a href="/blog/optimize-pdf-under-50kb-government-recruitment-forms">the 50 KB guide</a> covers the tighter cases.</p>
 
-  // <p><strong>The bundle.</strong> If the application wants your resume, marksheets and ID as one file, <a href="/merge-pdf">Merge PDF</a> puts them in the order you choose - and it is worth reading the <a href="/blog/common-pdf-mistakes-online-job-applications">common formatting mistakes</a> before you assemble it.</p>
+  <p><strong>The bundle.</strong> If the application wants your resume, marksheets and ID as one file, <a href="/merge-pdf">Merge PDF</a> puts them in the order you choose - and it is worth reading the <a href="/blog/common-pdf-mistakes-online-job-applications">common formatting mistakes</a> before you assemble it.</p>
 
-  // <p><strong>A locked file.</strong> If your resume PDF asks for a password to open, nothing can edit its properties until that comes off. Use <a href="/unlock-pdf">Unlock PDF</a> first.</p>
+  <p><strong>A locked file.</strong> If your resume PDF asks for a password to open, nothing can edit its properties until that comes off. Use <a href="/unlock-pdf">Unlock PDF</a> first.</p>
 
-  // <h2>Frequently Asked Questions</h2>
+  <h2>Frequently Asked Questions</h2>
 
-  // <p><strong>Q: Do recruiters really check document properties?</strong><br>
-  //   A: Not all of them, but enough that it is worth the thirty seconds. More reliably, applicant tracking systems parse the file, and some of them read those fields as part of building a candidate record.</p>
+  <p><strong>Q: Do recruiters really check document properties?</strong><br>
+    A: Not all of them, but enough that it is worth the thirty seconds. More reliably, applicant tracking systems parse the file, and some of them read those fields as part of building a candidate record.</p>
 
-  // <p><strong>Q: Should I clear the Author field or put my own name in?</strong><br>
-  //   A: Either is fine. Your own name is the natural choice for your own work. An empty field is better than someone else's name, so if in doubt, clear it.</p>
+  <p><strong>Q: Should I clear the Author field or put my own name in?</strong><br>
+    A: Either is fine. Your own name is the natural choice for your own work. An empty field is better than someone else's name, so if in doubt, clear it.</p>
 
-  // <p><strong>Q: Will this change how my resume looks?</strong><br>
-  //   A: No. The pages are untouched - only the information block alongside them is rewritten. Your layout, fonts and spacing come through exactly as they were, and the file size barely moves.</p>
+  <p><strong>Q: Will this change how my resume looks?</strong><br>
+    A: No. The pages are untouched - only the information block alongside them is rewritten. Your layout, fonts and spacing come through exactly as they were, and the file size barely moves.</p>
 
-  // <p><strong>Q: I made the PDF from Word. Can I not just fix it there?</strong><br>
-  //   A: You can, if you still have the source file and know where the setting lives. This is for the far more common case where you only have the PDF, or where the field survived the export anyway.</p>
+  <p><strong>Q: I made the PDF from Word. Can I not just fix it there?</strong><br>
+    A: You can, if you still have the source file and know where the setting lives. This is for the far more common case where you only have the PDF, or where the field survived the export anyway.</p>
 
-  // <p><strong>Q: Does removing the author name look like I am hiding something?</strong><br>
-  //   A: No. An empty Author field is completely ordinary - a great many PDFs have one. A field naming a person who is not you is the version that raises questions.</p>
+  <p><strong>Q: Does removing the author name look like I am hiding something?</strong><br>
+    A: No. An empty Author field is completely ordinary - a great many PDFs have one. A field naming a person who is not you is the version that raises questions.</p>
 
-  // <p><strong>Q: Is my resume uploaded anywhere to do this?</strong><br>
-  //   A: No. It is opened, read and rewritten inside your browser on your own device. A resume carries your phone number, your address and your employment history, which is a poor thing to hand to a server you know nothing about.</p>
+  <p><strong>Q: Is my resume uploaded anywhere to do this?</strong><br>
+    A: No. It is opened, read and rewritten inside your browser on your own device. A resume carries your phone number, your address and your employment history, which is a poor thing to hand to a server you know nothing about.</p>
 
-  // <h2>The Short Version</h2>
+  <h2>The Short Version</h2>
 
-  // <p>The Author field on a PDF comes from the machine that made the document, not from the person sending it, so a borrowed template or a shared laptop puts someone else's name on your resume. It is invisible on the page and perfectly visible in the properties panel.</p>
+  <p>The Author field on a PDF comes from the machine that made the document, not from the person sending it, so a borrowed template or a shared laptop puts someone else's name on your resume. It is invisible on the page and perfectly visible in the properties panel.</p>
 
-  // <p>Put your own name in, give the file a real title, clear the software lines, and send it. Open <a href="/remove-pdf-metadata">Remove PDF Metadata</a> and it is a half-minute job.</p>
+  <p>Put your own name in, give the file a real title, clear the software lines, and send it. Open <a href="/remove-pdf-metadata">Remove PDF Metadata</a> and it is a half-minute job.</p>
 
-  // `
-  // },
+  `
+  },
   // {
   //   id: "admit-card-pdf-to-image-save-gallery",
   // title: "Save Your Admit Card PDF as an Image in Your Phone Gallery",
@@ -5013,7 +5013,7 @@ export const blogsData = [
   //   A: You can print the image in a pinch, but for the cleanest print, print straight from the original PDF you downloaded from the official website. Keep the JPG as your fast offline copy for the exam queue.</p>
 
   // `
-  // },
+  // }, done
   // {
   //   id: "copy-text-from-government-notification-pdf",
   // title: "How to Copy Text From a Government Notification PDF (Eligibility, Age Limit, Syllabus)",
